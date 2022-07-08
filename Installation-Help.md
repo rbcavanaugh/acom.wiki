@@ -1,0 +1,64 @@
+### Installing the app locally via `remotes::install_github()`
+
+1. Install R (required) and RStudio (strongly recommended)
+
+    - A guide to installing R and RStudio can be found here: https://psyteachr.github.io/reprores-v2/installingr.html
+
+    - A guide to using RStudio can be found here: https://psyteachr.github.io/reprores-v2/intro.html
+
+    - **From this point forward, we strongly recommend using RStudio instead of the R GUI**
+
+    - If your computer is through your university/hospital and there are restrictions on 
+installing software, you may need to request administration rights for the installation process
+
+    - If you already have R installed on your computer, we recommend making sure your R-version is > 3.6.0. You can check which R version you have installed by running `sessionInfo()` in the R console.
+
+2. Enable LaTeX and pandoc (recommended, if you would like the app to generate a PDF performance report)
+ 
+    **If you're using R and the R GUI** (not Rstudio), you'll need to install pandoc separately to use the report function (Rstudio comes with pandoc, but R and the R GUI do not). Install pandoc from https://pandoc.org/installing.html. You can check for a pandoc installation before or after installing using `rmarkdown::find_pandoc()`. *If you're using RStudio, you should not need to install pandoc separately.*
+
+    For R/RGUI and RStudio, you will need to install a LaTeX distribution. TinyTex is a lightweight LaTeX distribution and typically recommended for R and Rmarkdown (https://bookdown.org/yihui/rmarkdown-cookbook/install-latex.html). Run the following in the console in RStudio or the R GUI. (If you're not sure which part of RStudio is the console, look here: https://psyteachr.github.io/reprores-v2/intro.html#rstudio_ide).  
+
+    ```{r}
+    tinytex::install_tinytex()
+    ```
+
+3. Download the ACOM package
+
+    Run the following code in the console in RStudio or the R GUI:
+
+    ```{r}
+    install.packages("remotes")
+    remotes::install_github("rbcavanaugh/acom")
+    ```
+
+    - If asked to install packages from source binaries, we recommended selecting 'no'.
+    - If asked to update packages, we recommend selecting yes.
+    - Sometimes this can cause errors. Please raise an issue in github (https://github.com/rbcavanaugh/acom/issues) if there are any problems downloading the app. Copy and paste the error into the issue. 
+
+4. Run the app using the built in function
+
+    ```{r}
+    library(acom)
+    acom::run_app()
+    ```
+
+
+### Remote access to the app, run locally
+
+    1. Follow steps 1-3 above
+
+    2. Install packages required for the app 
+
+    ```{r}
+    install.packages(c('config', 'golem','shiny', 'shinyvalidate', 'catR','DT','shinyjs','tibble','tidyr','dplyr','pkgload','htmltools', 
+    'rmarkdown','magrittr', 'knitr', readxl))
+    ```
+
+    3. The app can then be run by entering the following code in the console
+
+    ```{r}
+    shiny::runGitHub("rb-cavanaugh/acom")
+    ```
+
+    - If you get any errors about missing a package, install it (run `install.packages("packagename")` in the R console), restart your session, and try again*
