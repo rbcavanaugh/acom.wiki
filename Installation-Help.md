@@ -1,4 +1,4 @@
-# Installing the app locally via `remotes::install_github()`
+### Installing the app locally via `remotes::install_github()`
 
 1. Install R (required) and RStudio (strongly recommended)
 
@@ -43,7 +43,7 @@ installing software, you may need to request administration rights for the insta
     acom::run_app()
     ```
 
-# Remote access to the app, run locally
+### Remote access to the app, run locally
     
 1. Follow steps 1-3 above
 
