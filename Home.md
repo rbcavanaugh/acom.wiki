@@ -17,9 +17,9 @@ installing software, you may need to request administration rights for the insta
 
 2. Enable LaTeX and pandoc (recommended, if you would like the app to generate a PDF performance report)
  
-    **If you're using R and the R GUI** (not Rstudio), you'll need to install pandoc separately to use the report function (Rstudio comes with pandoc, but R and the R GUI do not). Install pandoc from https://pandoc.org/installing.html. You can check for a pandoc installation before or after installing using `rmarkdown::find_pandoc()`. *If you're using RStudio, you should not need to install pandoc separately.*
+    **If you're using R and the R GUI** (not Rstudio), you'll need to install pandoc separately to use the report function (Rstudio comes with pandoc, but R and the R GUI do not). Install pandoc from https://pandoc.org/installing.html. You can check for a pandoc installation before or after installing using `rmarkdown::find_pandoc()`. *If you're using RStudio, you should not need to install pandoc separately and can skip this step.*
 
-    For R/RGUI and RStudio, you will need to install a LaTeX distribution. TinyTex is a lightweight LaTeX distribution and typically recommended for R and Rmarkdown (https://bookdown.org/yihui/rmarkdown-cookbook/install-latex.html). Run the following in the console in RStudio or the R GUI. 
+    For both RStudio and the R/R GUI, you will need to install a LaTeX distribution. TinyTex is a lightweight LaTeX distribution and typically recommended for R and Rmarkdown (https://bookdown.org/yihui/rmarkdown-cookbook/install-latex.html). Run the following in the console in RStudio or the R GUI. 
 
     ```{r}
     tinytex::install_tinytex()
