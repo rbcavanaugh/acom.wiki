@@ -22,7 +22,7 @@ installing software, you may need to request administration rights for the insta
     For both RStudio and the R/R GUI, you will need to install a LaTeX distribution. TinyTex is a lightweight LaTeX distribution and typically recommended for R and Rmarkdown (https://bookdown.org/yihui/rmarkdown-cookbook/install-latex.html). Run the following in the console in RStudio or the R GUI. 
 
     ```{r}
-    # install.packages("rmarkdown") # Only necessary if you are using the R GUI. Uncomment (remove # sign) to run.
+    # install.packages("rmarkdown") # Only necessary if you **are not** using RStudio. Uncomment (remove # sign) to run.
     tinytex::install_tinytex()
     ```
 
