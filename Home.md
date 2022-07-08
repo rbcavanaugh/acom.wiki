@@ -63,3 +63,10 @@ installing software, you may need to request administration rights for the insta
     ```
 
 - If you get any errors about missing a package, install it (run `install.packages("packagename")` in the R console), restart your session, and try again*
+
+### Troubleshooting errors
+
+1. If you get an error saying "`Error in loadNamespace(x): there is no package called "rmarkdown'`" if means you need to install that package. For example, the following error can be resolved by running `install.packages("rmarkdown")` in the console, and then re-running `rmarkdown::find_pandoc()` and `tinytex::install_tinytex()`
+
+![image](https://user-images.githubusercontent.com/46727239/178054263-60124621-4647-4994-9217-0b5e52e56a64.png)
+
