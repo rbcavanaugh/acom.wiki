@@ -1,4 +1,4 @@
-### Installing the app locally via `remotes::install_github()`
+# Installing the app locally via `remotes::install_github()`
 
 1. Install R (required) and RStudio (strongly recommended)
 
@@ -43,22 +43,20 @@ installing software, you may need to request administration rights for the insta
     acom::run_app()
     ```
 
+# Remote access to the app, run locally
+    
+1. Follow steps 1-3 above
 
-### Remote access to the app, run locally
-
-    1. Follow steps 1-3 above
-
-    2. Install packages required for the app 
+2. Install packages required for the app by running the following in your console
 
     ```{r}
-    install.packages(c('config', 'golem','shiny', 'shinyvalidate', 'catR','DT','shinyjs','tibble','tidyr','dplyr','pkgload','htmltools', 
-    'rmarkdown','magrittr', 'knitr', readxl))
+    install.packages(c('config', 'golem','shiny', 'shinyvalidate', 'catR','DT','shinyjs','tibble','tidyr','dplyr','pkgload','htmltools', 'rmarkdown','magrittr', 'knitr', readxl))
     ```
 
-    3. The app can then be run by entering the following code in the console
+3. The app can then be run by entering the following code in the console
 
     ```{r}
     shiny::runGitHub("rb-cavanaugh/acom")
     ```
 
-    - If you get any errors about missing a package, install it (run `install.packages("packagename")` in the R console), restart your session, and try again*
+- If you get any errors about missing a package, install it (run `install.packages("packagename")` in the R console), restart your session, and try again*
