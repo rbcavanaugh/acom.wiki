@@ -1,4 +1,4 @@
-# Installion help for the ACOM application
+# Installation help for the ACOM application
 
 ### Installing the app locally via `remotes::install_github()`
 
