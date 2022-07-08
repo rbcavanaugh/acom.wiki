@@ -66,7 +66,7 @@ installing software, you may need to request administration rights for the insta
 
 ### Troubleshooting errors
 
-1. If you get an error saying "`Error in loadNamespace(x): there is no package called "rmarkdown'`" if means you need to install that package. For example, the following error can be resolved by running `install.packages("rmarkdown")` in the console, and then re-running `rmarkdown::find_pandoc()` and `tinytex::install_tinytex()`
+1. If you get an error saying "`Error in loadNamespace(x): there is no package called "rmarkdown'`" if means you need to install that package. For example, the following error can be resolved by running `install.packages("rmarkdown")` in the console, and then re-running `rmarkdown::find_pandoc()` and `tinytex::install_tinytex()`. Installing rmarkdown works for both commands, because tinytex is included when you install rmarkdown.
 
-![image](https://user-images.githubusercontent.com/46727239/178054263-60124621-4647-4994-9217-0b5e52e56a64.png)
+<img src="https://user-images.githubusercontent.com/46727239/178055078-22c822fc-f64e-4b8c-8ab4-dbdf2d2251ba.png" width="500">
 
