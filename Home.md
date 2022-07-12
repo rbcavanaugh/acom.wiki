@@ -10,7 +10,7 @@
 
     - A guide to using RStudio can be found here: <a href="https://psyteachr.github.io/reprores-v2/intro.html" target="_blank">https://psyteachr.github.io/reprores-v2/intro.html</a>
 
-    - Each of the commands below can be run by copying and pasting them into the console. 
+    - Each of the commands below can be run by copying and pasting them into the console and hitting the enter key. 
 
     - *From this point forward, we strongly recommend using RStudio instead of the R GUI*
 
