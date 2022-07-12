@@ -1,19 +1,19 @@
-# Installation help for the ACOM application
+# Installation instructions for the ACOM application
 
-### Installing the app locally via `remotes::install_github()`
+### Installation Option 1. Installing the app locally via `remotes::install_github()`
 
 1. Install R (required) and RStudio (strongly recommended)
 
-    - A guide to installing R and RStudio can be found here: https://psyteachr.github.io/reprores-v2/installingr.html
+    - A guide to installing R and RStudio can be found here: <a href="https://psyteachr.github.io/reprores-v2/installingr.html" target="_blank">https://psyteachr.github.io/reprores-v2/installingr.html</a>
 
-    - A guide to using RStudio can be found here: https://psyteachr.github.io/reprores-v2/intro.html
+    - A guide to using RStudio can be found here: <a href="https://psyteachr.github.io/reprores-v2/intro.html" target="_blank">https://psyteachr.github.io/reprores-v2/intro.html</a>
 
-    - **From this point forward, we strongly recommend using RStudio instead of the R GUI**
+    - *From this point forward, we strongly recommend using RStudio instead of the R GUI*
 
     - If your computer is through your university/hospital and there are restrictions on 
 installing software, you may need to request administration rights for the installation process
 
-    - If you already have R installed on your computer, we recommend making sure your R-version is > 3.6.0. You can check which R version you have installed by running `sessionInfo()` in the R console (if you're not sure which part of RStudio is the console, look here: https://psyteachr.github.io/reprores-v2/intro.html#rstudio_ide).  
+    - If you already have R installed on your computer, we recommend making sure your R-version is > 3.6.0. You can check which R version you have installed by running `sessionInfo()` in the R console (if you're not sure which part of RStudio is the console, look here: <a href="https://psyteachr.github.io/reprores-v2/intro.html#rstudio_ide" target="_blank">https://psyteachr.github.io/reprores-v2/intro.html#rstudio_ide</a> ).  
 
 2. Enable LaTeX and pandoc (recommended, if you would like the app to generate a PDF performance report)
  
@@ -46,7 +46,7 @@ installing software, you may need to request administration rights for the insta
     acom::run_app()
     ```
 
-### Remote access to the app, run locally
+### Option 2. Remote access to the app, run locally
     
 1. Follow steps 1-3 above
 
