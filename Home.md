@@ -6,30 +6,33 @@
 
     - A guide to installing R and RStudio can be found here: <a href="https://psyteachr.github.io/reprores-v2/installingr.html" target="_blank">https://psyteachr.github.io/reprores-v2/installingr.html</a>. In this guide "R" refers to the statistical programming language and basic GUI that comes with R. RStudio refers to the application that runs R and has many additional features.
 
-
-<img src="https://user-images.githubusercontent.com/46727239/178483770-c697a4b2-a2d1-477e-b5b4-29f323e12b63.png" width="700">
-
+    <img src="https://user-images.githubusercontent.com/46727239/178483770-c697a4b2-a2d1-477e-b5b4-29f323e12b63.png" width="700">
 
     - A guide to using RStudio can be found here: <a href="https://psyteachr.github.io/reprores-v2/intro.html" target="_blank">https://psyteachr.github.io/reprores-v2/intro.html</a>
+
+    - Each of the commands below can be run by copying and pasting them into the console. 
 
     - *From this point forward, we strongly recommend using RStudio instead of the R GUI*
 
     - If your computer is through your university/hospital and there are restrictions on 
 installing software, you may need to request administration rights for the installation process
 
-    - If you already have R installed on your computer, we recommend making sure your R-version is > 3.6.0. You can check which R version you have installed by running `sessionInfo()` in the R console (if you're not sure which part of RStudio is the console, look here: <a href="https://psyteachr.github.io/reprores-v2/intro.html#rstudio_ide" target="_blank">https://psyteachr.github.io/reprores-v2/intro.html#rstudio_ide</a> ).  
+    - If you already have R installed on your computer, we recommend making sure your R-version is > 3.6.0. You can check which R version you have installed by running `sessionInfo()` in the console. 
 
-2. Enable LaTeX and pandoc (recommended, if you would like the app to generate a PDF performance report)
+2. Enable LaTeX and install pandoc (recommended, if you would like the app to generate a PDF performance report)
 
-    Install a LaTeX distribution: TinyTex is a lightweight LaTeX distribution and typically recommended for R and Rmarkdown (https://bookdown.org/yihui/rmarkdown-cookbook/install-latex.html). Run the following in the console in RStudio or the R GUI. 
+    If you're using R/R GUI (not Rstudio), you'll need to install rmarkdown (the R package) and pandoc (install pandoc from https://pandoc.org/installing.html) to use the report function (Rstudio comes with pandoc, but R/R GUI do not). 
+    
+    ```{r}
+    install.packages("rmarkdown")
+    ```
+    
+    Install a LaTeX distribution: TinyTex is a lightweight LaTeX distribution and is typically recommended for R and Rmarkdown (https://bookdown.org/yihui/rmarkdown-cookbook/install-latex.html). Run the following in the console in RStudio or the R GUI. 
+
 
     ```{r}
-    # install.packages("rmarkdown") # Only necessary if you **are not** using RStudio. Uncomment (remove # sign) to run.
     tinytex::install_tinytex()
     ```
-
-    *If you're using R/R GUI* (not Rstudio), you'll need to install pandoc separately to use the report function (Rstudio comes with pandoc, but R/R GUI do not). Install pandoc from https://pandoc.org/installing.html. You can check for a pandoc installation before or after installing using `rmarkdown::find_pandoc()`.
-
 
 3. Download the ACOM package
 
