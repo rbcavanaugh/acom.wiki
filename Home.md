@@ -15,7 +15,7 @@
     - *From this point forward, we strongly recommend using RStudio instead of the R GUI*
 
     - If your computer is through your university/hospital and there are restrictions on 
-installing software, you may need to request administration rights for the installation process
+installing software, you may need to request administration rights for the installation process. If you're unable to install R/RStudio, you can create an RStudio Cloud account (https://rstudio.cloud/) and install and run the acom application there. 
 
     - If you already have R installed on your computer, we recommend making sure your R-version is > 3.6.0. You can check which R version you have installed by running `sessionInfo()` in the console. 
 
