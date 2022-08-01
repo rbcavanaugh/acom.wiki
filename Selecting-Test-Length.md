@@ -10,11 +10,9 @@
 
 - Although our initial work on the ACOM suggested that 12 items provided usefully precise score estimates, more recent data collected from a larger sample of participants with aphasia by a larger number of clinicians suggests that 12 items provide unacceptably low reliability, with test-retest reliability coefficients below 0.80.
 
-![image](https://user-images.githubusercontent.com/46727239/182187811-05c60ba4-a512-45af-8f9e-83f4e9693120.png)
-
-
 - Reliability is of greatest concern when attempting to interpret change scores derived from multiple longitudinal administrations to a single person with aphasia. For users who desire only a rough estimate of self-reported communicative effectiveness at a single point in time, or who are seeking to analyze scores aggregated across groups of persons with aphasia, shorter test lengths with correspondingly lower reliability may suffice.
 
 The figure below shows estimated test-retest reliability as a function of test length. The data were obtained from a sample of 101 persons with aphasia of a at least six months post-onset. These participants were given the ACOM twice over the span of approximately two weeks with no intervening aphasia treatment. On both occasions, participants were given all 59 ACOM items, with the first 12 administered adaptively and the remaining items given in random order, with an additional 40 candidate items randomly interspersed in most cases. These additional candidate items were not included in any of the score estimates. The test-retest reliability estimates shown in the plot below were obtained by post-hoc simulation of adaptive administration of all test lengths between 12 and 59, inclusive. For each test length, test-retest reliability was estimated using the two-way absolute agreement intraclass correlation coefficient model. 
 
-<img src="p1.png" alt="test-retest relaibility figure" style="display: block;margin-left: auto;margin-right: auto;width: 80%;"/>
+![image](https://user-images.githubusercontent.com/46727239/182187811-05c60ba4-a512-45af-8f9e-83f4e9693120.png)
+
